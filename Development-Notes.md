@@ -7,10 +7,11 @@
 ## Panels
 | Panel | Description |
 | --- | --- |
-| MainPanel | Main panel with the offsets base, bytes and data as ASCII. |
-| InfoPanel | Where messages and the current positions are shown. |
+| TitlePanel | Filename. |
+| MainPanel | Offsets base, data and ASCII. |
+| InfoPanel | Messages and the current positions. |
 | OffsetPanel | Current offset base, and byte offsets. |
-| ControlPanel | Actions and shortcuts are shown. |
+| ControlPanel | Actions and shortcuts. |
 
 ## Description legend
 - `+` : Addition
