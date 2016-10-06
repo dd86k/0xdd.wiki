@@ -1,3 +1,11 @@
-Welcome to the 0xDD wiki!
+Welcome to the 0xdd wiki!
 
-On the right you can check the various help pages.
+## About
+
+Inspired by EDIT (MS-DOS), 0xdd is a simple, interactive, hexadecimal file viewer for Windows, macOS, and Linux based operating systems.
+
+## History
+
+This project went live on Github the October 5th, 2015 as my first tool.
+
+Back then, I decided to do a file hexadecimal viewer because it was a simple choice, something good to start with. It started with the name "ConHexView". Then a journey began.
