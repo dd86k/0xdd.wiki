@@ -1,3 +1,4 @@
 ### User Manual
 1. [Arguments](Arguments)
-2. [Shortcuts](Shortcuts)
+2. [Navigation](Navigation)
+3. [Shortcuts](Shortcuts)
