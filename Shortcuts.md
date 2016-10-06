@@ -1,7 +1,3 @@
-Actions, shown at the bottom, are activated by shortcuts.
-
-`^` is a short way of saying `CTRL+`, so `^P` is interpreted as `CTRL+P`.
-
 ## ^G Goto
 Go to an exact position in the file.
 
