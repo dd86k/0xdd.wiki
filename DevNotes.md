@@ -7,26 +7,18 @@
 ## Panels
 | Panel | Description |
 | --- | --- |
-| TitlePanel | Filename. |
-| MainPanel | Offsets base, data and ASCII. |
-| InfoPanel | Messages and the current positions. |
+| MenuBarPanel | Menu bar. |
 | OffsetPanel | Current offset base, and byte offsets. |
-| ControlPanel | Actions and shortcuts. |
-
-## Description legend
-- `+` : Addition
-- `*` : Fix
-- `~` : Notes
-- `-` : Removal
+| MainPanel | File data. |
+| InfoPanel | Messages and the current positions. |#
 
 ## Stolen keys
-It happens that pre-defined shortcuts are already taken from terminals and command prompts.
+The conhost, cmd, and other UNIX based terminals have their own set of shortcuts, which we are not allowed to use.
 
-This list contains no duplicates.
-
-## Windows 10
+### Windows 10
 - F11 : Fullscreen.
 - CTRL+F : Search DialogBox.
-- CTRL+HOME and CTRL+END : No idea, assuming to scroll to the end of cmd.
+- CTRL+HOME : Scroll all the way up.
+- CTRL+END : Scroll all the way down.
 - CTRL+A : Selects all output.
 - CTRL+C and CTRL+V : Copy and paste.
