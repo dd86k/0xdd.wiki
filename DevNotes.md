@@ -25,8 +25,6 @@ In 0xdd, the UI is divided into multiple sections, of which I call panels.
 
 The panels are in charge of what to render on screen. Their `Draw()` method places the heavy stuff while `Update()` updates only the live stuff.
 
-`MainPanel` only has an Update method because all of its section only consist of data.
-
 | Panel | Description |
 | --- | --- |
 | MenuBarPanel | Menu bar. |
