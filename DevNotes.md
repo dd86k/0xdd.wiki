@@ -13,7 +13,7 @@ Files are divided into what role they fill.
 | DumperModule.cs | Used for dumping data into a HEXDMP file. |
 | FinderModule.cs | Used to find information in a file. |
 | InfoPanel.cs | The information panel, shows positions and messages. |
-| MainPanel.cs | Main data panel, using the offset and data in bytes and ASCII characters. |
+| FilePanel.cs | Main data panel, using the offset and data in bytes and ASCII characters. |
 | MenuBarPanel.cs | Menubar and MenuItem. |
 | OffsetPanel.cs | Top per-byte offset bar. |
 | Program.cs | Main starting point. |
