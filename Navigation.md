@@ -30,13 +30,13 @@ Offset h  00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F                       
  DEC:00022048 | HEX:00005620 | OCT:00053040                                 0%  <─ 4.
 ```
 
-1. Menu bar (MenuBarPanel)
-2. Current offset (one letter), offset from current position (OffsetPanel)
-3. File data (MainPanel)
+1. Menu bar
+2. Current offset (one letter), offset from current position
+3. File data
   - Offset (Left)
   - Byte data (Middle)
   - ASCII data (Right)
-4. Current position : Decimal, Hexadecimal, Octal, and Ratio (InfoPanel)
+4. Current position : Decimal, Hexadecimal, Octal, and file position Ratio.
 
 ### Move by
 - One byte: **Left** and **right** arrow key.
