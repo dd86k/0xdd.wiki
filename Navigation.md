@@ -31,7 +31,7 @@ Offset h  00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F                       
 ```
 
 1. Menu bar (MenuBarPanel)
-2. Byte offset with header (OffsetPanel)
+2. Current offset (one letter), offset from current position (OffsetPanel)
 3. File data (MainPanel)
   - Offset (Left)
   - Byte data (Middle)
