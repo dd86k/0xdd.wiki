@@ -43,6 +43,9 @@ The conhost, cmd, and other UNIX based terminals have their own set of shortcuts
 - CTRL+A : Selects all output.
 - CTRL+C and CTRL+V : Copy and paste.
 
+### xfce4-terminal
+- CTRL+LEFT and CTRL+RIGHT : No idea.
+
 # Plugins
 
 A planned feature.
