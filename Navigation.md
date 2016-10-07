@@ -38,20 +38,19 @@ Offset h  00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F                       
   - ASCII data (Right)
 4. Current position : Decimal, Hexadecimal, Octal, and Ratio (InfoPanel)
 
-To move by...
+### Move by
 - One byte: **Left** and **right** arrow key.
 - One line: **Up** and **down** arrow keys.
 - One page: **PageUp** and **PageDown** keys.
 
-To move to...
+### Move to
 - The beginning of the file: **HOME** key.
 - The beginning of a line: To be decided. Planned to implement.
 - The end of the file: **END** key.
 - A specific position in the file: **CTRL+G** shortcut.
 
-To align to the view width, hold **CTRL** and hit either the right or left arrow key.
-
-0xdd's view will stay within the file's length.
+### Aligning
+To align with the view width, hold **CTRL** and hit either the right or left arrow key. This acts like HOME and END like on a text editor.
 
 ## Menu
 
