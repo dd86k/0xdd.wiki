@@ -4,8 +4,8 @@ It's possible to give direct commands to 0xdd. Note that both slashes (/) and da
 
 | Parameter | Description and use |
 | :--: | :--: |
-| `/v` | Starting offset view. Default: Hexadecimal |
-| `/dump` | Dump data of t he file instead. |
+| `/o` | Starting offset view. Default: Hexadecimal |
+| `/dump` | Dump data to a text file. |
 
 ### Examples
 
