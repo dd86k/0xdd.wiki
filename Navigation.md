@@ -1,6 +1,6 @@
 In 0xdd, navigation happens when a user changes the position to read in a file.
 
-## Main application
+## Screen output
 
 ```
  File  Edit  Search  View  Options  ?                                           <─ 1.
@@ -27,7 +27,7 @@ Offset h  00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F                       
 00005750  FF 8D 76 01 80 F9 2D 75 06 0F B7 43 2A EB 35 80  ..v...-u...C*.5.       |
 00005760  F9 2E 75 06 0F B7 43 2E EB 2A 80 F9 65 74 21 80  ..u...C..*..et!.       |
 00005770  F9 45 74 1C 80 F9 2B 75 06 0F B7 43 2C EB 15 8D  .Et...+u...C,...     <─┘
- DEC:00022048 | HEX:00005620 | OCT:00053040                                 0%  <─ 4.
+ DEC:00022048 | HEX:00005620 | OCT:00053040 <-4.                            0%  <─ 5.
 ```
 
 1. Menu bar
@@ -36,7 +36,8 @@ Offset h  00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F                       
   - Offset (Left)
   - Byte data (Middle)
   - ASCII data (Right)
-4. Current position : Decimal, Hexadecimal, Octal, and file position Ratio.
+4. Current offsets : Decimal, Hexadecimal, Octal
+5. File position (+buffer size) ratio position in file.
 
 ### Move by
 - One byte: **Left** and **right** arrow key.
@@ -44,20 +45,14 @@ Offset h  00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F                       
 - One page: **PageUp** and **PageDown** keys.
 
 ### Move to
-- The beginning of the file: **HOME** key.
-- The beginning of a line: To be decided. Planned to implement.
-- The end of the file: **END** key.
+- At the end of a line: **END**
+- The beginning of a line: **HOME**
+- The beginning of the file: **CTRL+HOME**
+- At the end of the file: **CTRL+END**
 - A specific position in the file: **CTRL+G** shortcut.
 
-### Aligning
-To align with the view width, hold **CTRL** and hit either the right or left arrow key. This acts like HOME and END like on a text editor.
-
 ## Menu
-
-To enter the menu, press the Escape key.
-
-The right and left arrow keys will switch columns.
-
-The up and down arrow keys will switch rows.
-
-The Enter key is used to activate menu items.
+- Enter menu : **ESC**
+- Navigate : Arrow keys
+- Select item : **ENTER**
+- Quit menu : **ESC**
